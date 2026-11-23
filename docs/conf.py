@@ -1,4 +1,4 @@
-"""Sphinx configuration for dgimage."""
+'''Sphinx configuration for dgimage.'''
 
 import sys
 from importlib.metadata import version as _get_version
